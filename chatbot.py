@@ -2,7 +2,7 @@ from ai_model import ai_response
 
 
 def _looks_incomplete_reply(text):
-    if not text:
+    if not text:  
         return True
 
     cleaned = text.strip()
